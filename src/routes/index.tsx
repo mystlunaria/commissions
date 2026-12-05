@@ -9,7 +9,7 @@ import { Footer } from "@/components/Footer";
 
 const title = "mystlunaria - GFX Commissions";
 const description =
-  "Custom Roblox GFX commissions, icons, thumbnails, and logos.";
+  "Custom Roblox GFX commissions, icons, thumbnails, and typos.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

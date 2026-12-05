@@ -14,17 +14,17 @@ import tekFighting from "@/assets/tek personal project fighting game.png";
 import tekProjectIcon from "@/assets/tek personal project icon.png";
 import tekIcon from "@/assets/tek_personal_project_icon.png";
 
-const FILTERS = ["All work", "Icons", "Thumbnails", "Logos"] as const;
+const FILTERS = ["All work", "Icons", "Thumbnails", "Typos"] as const;
 type Filter = (typeof FILTERS)[number];
 
 const ITEMS: GalleryItem[] = [
   { src: christmasGroup, title: "", category: "Icons", width: 1024, height: 1024 },
   { src: gameIconSpring, title: "", category: "Icons", width: 1024, height: 1024 },
   { src: sscVdaySpringGroupIcon, title: "", category: "Icons", width: 1024, height: 1024 },
-  { src: serendipityLogo, title: "", category: "Logos", width: 1024, height: 1024 },
+  { src: serendipityLogo, title: "", category: "Typos", width: 1024, height: 1024 },
   { src: sscMainLogo, title: "", category: "Icons", width: 1024, height: 1024 },
   { src: sscThumbnailArt, title: "", category: "Thumbnails", width: 1024, height: 1024 },
-  { src: sscShortLogo, title: "", category: "Logos", width: 1024, height: 1024 },
+  { src: sscShortLogo, title: "", category: "Typos", width: 1024, height: 1024 },
   { src: tekFighting2, title: "", category: "Thumbnails", width: 1024, height: 1024 },
   { src: tekFighting, title: "", category: "Thumbnails", width: 1024, height: 1024 },
   { src: tekProjectIcon, title: "", category: "Icons", width: 1024, height: 1024 },

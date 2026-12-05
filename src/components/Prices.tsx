@@ -6,19 +6,19 @@ const PLANS = [
     icon: Image,
     title: "Game Icons",
     desc: "Single-icon designs optimized for Roblox profile and group use.",
-    price: "$10 / 3k Robux",
+    price: "$10 / 1k Robux",
   },
   {
     icon: Layers,
     title: "Game Thumbnails",
     desc: "Cinematic thumbnail artwork designed to stand out on Roblox.",
-    price: "$15 / 4.5k Robux",
+    price: "$15 / 1.5k Robux",
   },
   {
     icon: Crown,
-    title: "Logos",
-    desc: "Custom brand-style logos for groups, teams, and communities.",
-    price: "$7 / 2k Robux",
+    title: "Typos",
+    desc: "Custom brand-style typos for groups, teams, and communities.",
+    price: "$7 / 650 Robux",
   },
 ];
 
